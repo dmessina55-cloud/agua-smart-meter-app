@@ -1,6 +1,6 @@
 """Agua Connected Products - leak detection for smart water meters."""
 
-LEAK_THRESHOLD_LPM = 2.0  # liters/min of continuous flow
+LEAK_THRESHOLD_LPM = 1.5  # liters/min of continuous flow
 
 def is_leak(flow_readings_lpm, minutes=30):
   """Flag a leak if flow never drops below threshold for N minutes."""
